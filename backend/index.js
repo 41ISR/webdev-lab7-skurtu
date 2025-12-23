@@ -123,7 +123,7 @@ app.post('/api/auth/login', async (req, res) => {
             return res
                 .status(400)
                 .json({ error: 'Username and password are required' })
-        }
+        } //б
 
         const db = await readDB()
         const user = db.users.find((u) => u.username === username)
